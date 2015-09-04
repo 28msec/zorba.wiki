@@ -54,7 +54,7 @@ cmake -Doutdir=../zorba_modules -Dallmodules=1 -P modules/DownloadModules.cmake
 sudo apt-get install python-software-properties
 sudo add-apt-repository --yes ppa:fcavalieri/zorba
 sudo apt-get update
-sudo apt-get install libarchive-dev=3.0.4twentyeight~precise1
+sudo apt-get install libarchive-dev
 ```
 
 **Extra dependencies for the graphviz module**
