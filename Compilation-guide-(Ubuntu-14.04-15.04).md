@@ -41,6 +41,7 @@ cmake -DZORBA_WITH_BIG_INTEGER=ON -DZORBA_XQUERYX:BOOL=1 -DZORBA_TEST_XQUERYX:BO
 ## Building Zorba External modules
 
 **Checkout zorba external modules**
+
 Note that the zorba_modules folder must be located at `../zorba_modules` (respect to the folder where the zorba source code has been checked out. Moreover the `~` cannot be used in the `-Doutdir` parameter.
 ```
 cd ~/zorba/zorba
@@ -125,3 +126,6 @@ sudo apt-get install xmlbeans
 ```
 sudo apt-get install libfop-java libcommons-logging-java
 ```
+
+**Build**
+Follow zorba build instructions
