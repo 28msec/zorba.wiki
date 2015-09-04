@@ -1,5 +1,7 @@
 This page will guide you to compiling Zorba including all external modules on Ubuntu 14.04/15.04.
-Purpose of this guide is to build Zorba with all features enabled, rather than building with the least amount of dependencies.
+This page lists the individual requirements of the various zorba components and modules.
+If you are interested in compiling Zorba with all features and all external modules, refer to
+[[[[Ubuntu 14.04 15.04] Compilation Guide (All components)]].
 
 ## Building Zorba
 
