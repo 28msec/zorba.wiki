@@ -95,3 +95,23 @@ sudo apt-key add couchbase.key
 sudo apt-get update
 sudo apt-get install libcouchbase-dev
 ```
+
+** Extra dependencies for the <image> module**
+```
+sudo apt-get install libmagick++-dev
+```
+
+** Extra dependencies for the <geo> module**
+```
+sudo apt-get install libgeos++-dev
+```
+
+** Extra dependencies for the <schema-tools> module**
+```
+sudo apt-get install xmlbeans
+```
+
+** Extra dependencies for the <data-formatting> module**
+```
+sudo apt-get install libfop-java libcommons-logging-java
+```
