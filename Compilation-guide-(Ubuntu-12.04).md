@@ -115,3 +115,6 @@ sudo apt-get install xmlbeans
 ```
 sudo apt-get install libfop-java libcommons-logging-java
 ```
+
+**Build**
+Follow zorba build instructions
