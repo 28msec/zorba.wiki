@@ -9,7 +9,7 @@ cd ~/zorba
 git clone https://github.com/28msec/zorba.git
 ```
 
-**Installing mandatory dependencies**
+**Install mandatory dependencies**
 ```
 cd ~/zorba/build
 sudo apt-get install build-essential cmake libxml2-dev libicu-dev  libxerces-c-dev libcurl4-openssl-dev uuid-dev libxslt-dev
@@ -22,7 +22,7 @@ sudo apt-get install libbison-dev libfl-dev flex
 
 **Optional dependencies to rebuild documentation**
 ```
-sudo apt-get install doxygen
+sudo apt-get install doxygen texlive
 ```
 
 **Optional dependencies to use a multithreaded testdriver**
