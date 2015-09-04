@@ -1,6 +1,6 @@
 This page will guide you to compiling Zorba including all external modules on Ubuntu 12.04.
 This page is mean to be used when you are interested in compiling Zorba with all features and all external modules.
-If you want to build a subset of the zorba zorba components and modules refer to ....
+If you want to build a subset of the zorba zorba components and modules refer to [[[[Ubuntu 12.04] Compilation guide]]
 
 ## Building Zorba
 **Check out the source code**
