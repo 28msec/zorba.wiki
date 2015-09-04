@@ -59,7 +59,7 @@ cmake -Doutdir=../zorba_modules -Dallmodules=1 -P modules/DownloadModules.cmake
 
 **Extra dependencies for the archive module**
 ```
-sudo apt-get install libarchive-dev
+sudo apt-get install libarchive-dev=3.0.4twentyeight~precise1
 ```
 
 **Extra dependencies for the graphviz module**
