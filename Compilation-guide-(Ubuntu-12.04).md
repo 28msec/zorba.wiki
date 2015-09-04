@@ -42,3 +42,56 @@ sudo apt-get install libboost-filesystem-dev
 cd ~/zorba/build
 cmake -DZORBA_WITH_BIG_INTEGER=ON -DZORBA_XQUERYX:BOOL=1 -DZORBA_TEST_XQUERYX:BOOL=1 -DZORBA_WITH_BIG_INTEGER=1 -DCMAKE_BUILD_TYPE=Release -DZORBA_TEST_PLAN_SERIALIZATION:BOOL=1 -DZORBATEST_USE_MT_XQTS:BOOL=1 ~/zorba/zorba
 ```
+
+** Extra dependencies for the <archive> module**
+```
+sudo apt-get install libarchive-dev
+```
+
+** Extra dependencies for the <graphviz> module**
+```
+sudo apt-get install graphviz-dev
+```
+
+** Extra dependencies for the <util-jvm> module**
+```
+sudo apt-get install openjdk-7-jdk
+```
+
+** Extra dependencies for the <oracle-nosql-db> module**
+```
+wget http://download.oracle.com/otn-pub/otn_software/nosql-database/kv-c-driver_3.3.5-0_amd64.deb 
+sudo dpkg -i kv-c-driver_3.3.5-0_amd64.deb
+```
+
+** Extra dependencies for the <read-pdf> module**
+```
+sudo apt-get install libfontbox-java libjempbox-java libpdfbox-java libcommons-logging-java
+```
+
+** Extra dependencies for the <html> module**
+```
+sudo apt-get install libtidy-dev
+```
+
+** Extra dependencies for the <email> module**
+```
+sudo apt-get install python-software-properties
+sudo add-apt-repository --yes ppa:fcavalieri/zorba
+sudo apt-get update
+sudo apt-get install libc-client2007e-dev=8:2007e-1~dfsg-3.2ubuntu1zorba2
+```
+
+** Extra dependencies for the <sqlite> module**
+```
+sudo apt-get install libsqlite3-dev
+```
+
+** Extra dependencies for the <couchbase> module**
+```
+sudo wget -O/etc/apt/sources.list.d/couchbase.list http://packages.couchbase.com/ubuntu/couchbase-ubuntu1204.list
+wget  http://packages.couchbase.com/ubuntu/couchbase.key
+sudo apt-key add couchbase.key
+sudo apt-get update
+sudo apt-get install libcouchbase-dev
+```
