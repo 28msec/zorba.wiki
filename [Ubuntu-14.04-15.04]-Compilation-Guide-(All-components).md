@@ -32,7 +32,7 @@ sudo apt-get install libboost-filesystem-dev
 #External modules extra repositories
 sudo apt-get install python-software-properties
 sudo add-apt-repository --yes ppa:fcavalieri/zorba
-sudo wget -O/etc/apt/sources.list.d/couchbase.list http://packages.couchbase.com/ubuntu/couchbase-ubuntu1204.list
+sudo wget -O/etc/apt/sources.list.d/couchbase.list http://packages.couchbase.com/ubuntu/couchbase-ubuntu1404.list
 wget  http://packages.couchbase.com/ubuntu/couchbase.key
 sudo apt-key add couchbase.key
 sudo apt-get update
