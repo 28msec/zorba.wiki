@@ -1,6 +1,7 @@
 This page will guide you to compiling Zorba including all external modules on Ubuntu 12.04.
 Purpose of this guide is to build Zorba with all features enabled, rather than building with the least amount of dependencies.
 
+## Building Zorba
 **Check out the source code**
 ```
 sudo apt-get install git
@@ -43,6 +44,7 @@ cd ~/zorba/build
 cmake -DZORBA_WITH_BIG_INTEGER=ON -DZORBA_XQUERYX:BOOL=1 -DZORBA_TEST_XQUERYX:BOOL=1 -DZORBA_WITH_BIG_INTEGER=1 -DCMAKE_BUILD_TYPE=Release -DZORBA_TEST_PLAN_SERIALIZATION:BOOL=1 -DZORBATEST_USE_MT_XQTS:BOOL=1 ~/zorba/zorba
 ```
 
+## Building Zorba External Modules
 **Extra dependencies for the archive module**
 ```
 sudo apt-get install libarchive-dev
