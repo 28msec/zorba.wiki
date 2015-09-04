@@ -48,33 +48,33 @@ cmake -DZORBA_WITH_BIG_INTEGER=ON -DZORBA_XQUERYX:BOOL=1 -DZORBA_TEST_XQUERYX:BO
 sudo apt-get install libarchive-dev
 ```
 
-** Extra dependencies for the graphviz module**
+**Extra dependencies for the graphviz module**
 ```
 sudo apt-get install graphviz-dev
 ```
 
-** Extra dependencies for the util-jvm module**
+**Extra dependencies for the util-jvm module**
 ```
 sudo apt-get install openjdk-7-jdk
 ```
 
-** Extra dependencies for the oracle-nosql-db module**
+**Extra dependencies for the oracle-nosql-db module**
 ```
 wget http://download.oracle.com/otn-pub/otn_software/nosql-database/kv-c-driver_3.3.5-0_amd64.deb 
 sudo dpkg -i kv-c-driver_3.3.5-0_amd64.deb
 ```
 
-** Extra dependencies for the read-pdf module**
+**Extra dependencies for the read-pdf module**
 ```
 sudo apt-get install libfontbox-java libjempbox-java libpdfbox-java libcommons-logging-java
 ```
 
-** Extra dependencies for the html module**
+**Extra dependencies for the html module**
 ```
 sudo apt-get install libtidy-dev
 ```
 
-** Extra dependencies for the email module**
+**Extra dependencies for the email module**
 ```
 sudo apt-get install python-software-properties
 sudo add-apt-repository --yes ppa:fcavalieri/zorba
@@ -82,12 +82,12 @@ sudo apt-get update
 sudo apt-get install libc-client2007e-dev=8:2007e-1~dfsg-3.2ubuntu1zorba2
 ```
 
-** Extra dependencies for the sqlite module**
+**Extra dependencies for the sqlite module**
 ```
 sudo apt-get install libsqlite3-dev
 ```
 
-** Extra dependencies for the couchbase module**
+**Extra dependencies for the couchbase module**
 ```
 sudo wget -O/etc/apt/sources.list.d/couchbase.list http://packages.couchbase.com/ubuntu/couchbase-ubuntu1204.list
 wget  http://packages.couchbase.com/ubuntu/couchbase.key
@@ -96,22 +96,22 @@ sudo apt-get update
 sudo apt-get install libcouchbase-dev
 ```
 
-** Extra dependencies for the image module**
+**Extra dependencies for the image module**
 ```
 sudo apt-get install libmagick++-dev
 ```
 
-** Extra dependencies for the geo module**
+**Extra dependencies for the geo module**
 ```
 sudo apt-get install libgeos++-dev
 ```
 
-** Extra dependencies for the schema-tools module**
+**Extra dependencies for the schema-tools module**
 ```
 sudo apt-get install xmlbeans
 ```
 
-** Extra dependencies for the data-formatting module**
+**Extra dependencies for the data-formatting module**
 ```
 sudo apt-get install libfop-java libcommons-logging-java
 ```
