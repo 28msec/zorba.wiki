@@ -47,6 +47,16 @@ cmake -DZORBA_WITH_BIG_INTEGER=ON -DZORBA_XQUERYX:BOOL=1 -DZORBA_TEST_XQUERYX:BO
 ```
 
 ## Building Zorba External Modules
+
+**Checkout zorba external modules**
+
+Note that the zorba_modules folder must be located at `../zorba_modules` (respect to the folder where the zorba source code has been checked out. Moreover the `~` cannot be used in the `-Doutdir` parameter.
+```
+cd ~/zorba/zorba
+mkdir -p ~/zorba/zorba_modules
+cmake -Doutdir=../zorba_modules -Dallmodules=1 -P modules/DownloadModules.cmake
+```
+
 **Extra dependencies for the archive module**
 ```
 sudo apt-get install libarchive-dev
